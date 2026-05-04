@@ -1,3 +1,4 @@
+index.html
 import { motion } from 'motion/react';
 import { Mail, Phone, MapPin, Send, Bot } from 'lucide-react';
 
